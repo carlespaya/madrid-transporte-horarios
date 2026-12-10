@@ -1,0 +1,9 @@
+{
+  "name": "madrid-transporte-horarios",
+  "private": true,
+  "type": "module",
+  "description": "Prepara cada día los horarios de EMT Madrid, Metro, Metro Ligero y Cercanías para la app Madrid Transporte",
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}
